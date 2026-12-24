@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖蜜_抖蜜短视频内容社区_抖蜜创作达人平台</title>
+<meta name="description" content="抖蜜是面向短内容创作者的灵感与发布平台，提供热门选题、短视频脚本、达人成长课程与数据工具，帮助抖蜜用户持续产出优质内容。">
+<meta name="keywords" content="抖蜜,短视频创作,内容社区,达人成长">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="抖蜜_抖蜜短视频内容社区_抖蜜创作达人平台">
+<meta property="og:description" content="抖蜜聚集短视频创作者，提供选题灵感、脚本模板、拍摄教程与数据看板，陪伴每一位创作者稳步成长。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.doumi.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "抖蜜",
+  "alternateName": "抖蜜创作平台",
+  "url": "https://www.doumi.example/",
+  "description": "抖蜜是面向短内容创作者的灵感与发布平台，提供热门选题、短视频脚本、达人成长课程与数据工具。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "抖蜜",
+    "logo": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=200&q=60"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#e0367f;
+  --brand-dark:#b9286a;
+  --brand-soft:#fde9f2;
+  --ink:#1f2430;
+  --ink-2:#4a5266;
+  --line:#e6e9f0;
+  --bg:#ffffff;
+  --bg-2:#f6f7fb;
+  --ok:#12896b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,36,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.8rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo-mark{width:1.9rem;height:1.9rem;border-radius:10px;background:linear-gradient(135deg,var(--brand),#ff7fae);display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700}
+.nav{margin-left:auto}
+.nav-list{display:flex;gap:.25rem;align-items:center}
+.nav-list a{padding:.5rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;transition:.2s}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;cursor:pointer;font-size:1.1rem;color:var(--ink)}
+
+/* Hero */
+.hero{padding:3.5rem 0 3rem;background:
+  radial-gradient(1200px 420px at 80% -10%,var(--brand-soft),transparent 60%),var(--bg-2);}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center}
+.eyebrow{display:inline-block;background:var(--brand);color:#fff;font-size:.8rem;padding:.25rem .7rem;border-radius:999px;letter-spacing:.06em;margin-bottom:1rem}
+.hero h1 span{color:var(--brand)}
+.lead{color:var(--ink-2);font-size:1.05rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;border:1px solid transparent;cursor:pointer;transition:.2s;font-size:.95rem}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft)}
+.hero-card{background:#fff;border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:1.2rem;margin-top:1rem;font-size:.9rem;color:var(--ink-2)}
+.hero-stats strong{display:block;font-size:1.4rem;color:var(--brand-dark)}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-2)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f3d3e2}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.6rem}
+.card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;margin-bottom:.8rem}
+.tag{display:inline-block;font-size:.75rem;color:var(--brand-dark);background:var(--brand-soft);padding:.15rem .55rem;border-radius:999px;margin-right:.35rem;margin-bottom:.35rem}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.88rem;cursor:pointer;color:var(--ink-2);transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;min-width:190px;
+  font-family:inherit;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.empty-tip{color:var(--ink-2);background:var(--bg-2);padding:1rem;border-radius:12px;border:1px dashed var(--line)}
+
+/* Topic list */
+.topic-list{display:grid;gap:1rem}
+.topic-item{display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;transition:.25s}
+.topic-item:hover{border-color:#f3d3e2;box-shadow:var(--shadow)}
+.topic-index{font-size:1.3rem;font-weight:800;color:var(--brand);min-width:2ch;text-align:center}
+.topic-item h3{font-size:1.02rem;margin-bottom:.2rem}
+.topic-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.like-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem .9rem;cursor:pointer;font-size:.88rem;color:var(--ink-2);transition:.2s;white-space:nowrap}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;counter-reset:step}
+.step{background:var(--bg-2);border-radius:var(--radius);padding:1.2rem;border:1px solid var(--line)}
+.step::before{counter-increment:step;content:counter(step);display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;margin-bottom:.6rem;font-size:.9rem}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* Author / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.split-text p{color:var(--ink-2)}
+.author-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+
+/* FAQ */
+.faq details{border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.8rem;background:#fff;transition:.2s}
+.faq details[open]{border-color:#f3d3e2;box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:700}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:.8rem 0 0;color:var(--ink-2);font-size:.95rem}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;margin:2rem 0 3rem}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.9);max-width:38rem;margin:0 auto 1.2rem}
+.cta .btn-ghost{background:#fff;border-color:#fff;color:var(--brand-dark)}
+
+/* Footer */
+.site-footer{background:#151a24;color:#c3c9d6;padding:2.6rem 0 1.6rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a:hover{color:#ff9dbc}
+.footer-list li{margin-bottom:.4rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8b93a5;font-size:.85rem}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap}
+  .nav-toggle{display:block;margin-left:auto}
+  .nav{width:100%;margin-left:0}
+  .nav-list{display:none;flex-direction:column;align-items:stretch;gap:.2rem;padding:.5rem 0}
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.6rem .8rem}
+  .hero{padding:2.4rem 0 2rem}
+  .hero-stats{flex-wrap:wrap;gap:.8rem}
+  .topic-item{grid-template-columns:auto 1fr;gap:.7rem}
+  .like-btn{grid-column:1/-1;justify-self:start}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .cta{padding:2rem 1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="抖蜜首页">
+      <span class="logo-mark" aria-hidden="true">蜜</span>抖蜜
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开或关闭导航">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#topics">热门选题</a></li>
+        <li><a href="#learn">创作指南</a></li>
+        <li><a href="#authors">达人故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">抖蜜 · 内容创作社区</span>
+        <h1 id="heroTitle">抖蜜，让每一次<span>短视频创作</span>都有方向</h1>
+        <p class="lead">抖蜜汇集选题灵感、脚本模板、拍摄教程与成长数据，帮助新人创作者在三分钟内找到可执行的内容方向，也让成熟达人持续保持稳定产出。我们不追逐空洞的流量技巧，只关注内容本身的价值与节奏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">查看本周选题</a>
+          <a class="btn btn-ghost" href="#learn">阅读创作指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>42,000+</strong>活跃创作者</div>
+          <div><strong>1,800+</strong>选题灵感库</div>
+          <div><strong>96%</strong>用户表示更易坚持更新</div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=800&q=60" alt="抖蜜创作者在桌面整理短视频创意笔记与拍摄清单" loading="lazy">
+        <div class="tag-row" style="margin-top:.8rem">
+          <span class="tag">选题日历</span>
+          <span class="tag">脚本模板</span>
+          <span class="tag">数据看板</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="aboutTitle">抖蜜是谁：为普通创作者搭建的可靠内容工作台</h2>
+        <p>抖蜜起步于一个朴素的观察：很多人并不缺少热情，缺的是清晰的下一步。于是我们把创作流程拆成可复用的环节，从灵感采集到发布复盘，让内容生产变得有条理、可持续。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=60" alt="抖蜜团队在会议室讨论短视频选题方向与内容节奏" loading="lazy">
+          <h3>选题更贴近生活</h3>
+          <p>抖蜜的选题库来自真实用户提问与季节节点，覆盖美食、家居、通勤、亲子与生活方式等方向，避免脱离日常的空泛概念。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=60" alt="抖蜜创作者使用手机笔记本记录脚本结构与镜头要点" loading="lazy">
+          <h3>脚本结构清晰可抄</h3>
+          <p>每份脚本都标注开场钩子、信息密度、观众情绪转折与结尾引导，创作者只需替换自身素材，就能快速完成一条结构完整的内容。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=60" alt="抖蜜数据看板展示完播率、互动率与发布时间曲线" loading="lazy">
+          <h3>数据回看有依据</h3>
+          <p>发布后的前 24 小时是关键窗口。抖蜜提供完播率、互动率与流量来源的拆解，帮助你判断问题出在选题、结构还是画面表达。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="topicsTitle">本周抖蜜热门选题</h2>
+        <p>以下选题按当前内容热度与可拍摄难度综合排序，均适合手机或轻量设备完成。点击分类筛选，或在搜索框中输入关键词即时查找。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="选题分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="生活" aria-pressed="false">生活</button>
+        <button class="chip" data-filter="美食" aria-pressed="false">美食</button>
+        <button class="chip" data-filter="职场" aria-pressed="false">职场</button>
+        <button class="chip" data-filter="情感" aria-pressed="false">情感</button>
+        <div class="search-box">
+          <input type="search" id="topicSearch" placeholder="搜索选题，如：早餐" aria-label="搜索选题">
+          <button class="btn btn-primary" id="searchBtn" type="button" style="padding:.5rem 1rem">搜索</button>
+        </div>
+      </div>
+
+      <div class="topic-list" id="topicList">
+        <article class="topic-item" data-cat="生活" data-title="出租屋十分钟改造角落">
+          <div class="topic-index">01</div>
+          <div>
+            <h3>出租屋十分钟改造角落</h3>
+            <p>低成本、不动墙面，用灯光与织物完成情绪分区的反转镜头，适合家居与生活方式账号。</p>
+            <span class="tag">生活</span><span class="tag">家居</span>
+          </div>
+          <button class="like-btn" type="button" aria-pressed="false" data-likes="128">♡ 128</button>
+        </article>
+        <article class="topic-item" data-cat="美食" data-title="一人份快手早餐三件套">
+          <div class="topic-index">02</div>
+          <div>
+            <h3>一人份快手早餐三件套</h3>
+            <p>十五分钟完成的早餐组合，强调工序与热气特写，适合清晨通勤场景的高频内容。</p>
+            <span class="tag">美食</span><span class="tag">早餐</span>
+          </div>
+          <button class="like-btn" type="button" aria-pressed="false" data-likes="214">♡ 214</button>
+        </article>
+        <article class="topic-item" data-cat="职场" data-title="新人入职第一周的沟通清单">
+          <div class="topic-index">03</div>
+          <div>
+            <h3>新人入职第一周的沟通清单</h3>
+            <p>以口播加字幕卡片形式呈现，把模糊的职场经验拆成可执行动作，评论区互动率高。</p>
+            <span class="tag">职场</span><span class="tag">口播</span>
+          </div>
+          <button class="like-btn" type="button" aria-pressed="false" data-likes="176">♡ 176</button>
+        </article>
+        <article class="topic-item" data-cat="情感" data-title="深夜城市角落的十分钟独白">
+          <div class="topic-index">04</div>
+          <div>
+            <h3>深夜城市角落的十分钟独白</h3>
+            <p>用环境音与慢推镜头承载情绪，文字克制，适合做系列化更新以积累稳定听众。</p>
+            <span class="tag">情感</span><span class="tag">夜景</span>
+          </div>
+          <button class="like-btn" type="button" aria-pressed="false" data-likes="301">♡ 301</button>
+        </article>
+        <article class="topic-item" data-cat="生活" data-title="换季衣橱的三步整理法">
+          <div class="topic-index">05</div>
+          <div>
+            <h3>换季衣橱的三步整理法</h3>
+            <p>前后对比画面直观，适合叠加字幕说明步骤，转粉率在生活类内容中表现稳定。</p>
+            <span class="tag">生活</span><span class="tag">整理</span>
+          </div>
+          <button class="like-btn" type="button" aria-pressed="false" data-likes="89">♡ 89</button>
+        </article>
+        <article class="topic-item" data-cat="美食" data-title="家常酱料的万能配比">
+          <div class="topic-index">06</div>
+          <div>
+            <h3>家常酱料的万能配比</h3>
+            <p>强调可复述的数字记忆点，方便观众收藏，是提升收藏数据的实用型选题。</p>
+            <span class="tag">美食</span><span class="tag">教程</span>
+          </div>
+          <button class="like-btn" type="button" aria-pressed="false" data-likes="152">♡ 152</button>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的抖蜜选题，换一个关键词试试，或查看全部选题。</p>
+    </div>
+  </section>
+
+  <section id="learn" aria-labelledby="learnTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="learnTitle">抖蜜创作指南：把灵感变成可发布的成品</h2>
+        <p>创作者最常遇到的问题不是没有想法，而是想法无法落地。抖蜜把一条短视频的诞生拆成四个清晰环节，每一步都给出可核对的检查点。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确定单点主题</h3>
+          <p>一条内容只解决一个问题。把主题压缩成一句话，如果无法说清，说明信息量过载，需要删减而非补充。</p>
+        </div>
+        <div class="step">
+          <h3>设计前三秒钩子</h3>
+          <p>钩子可以是反差画面、明确结论或具体数字。抖蜜建议先写钩子再写正文，让开场承担留人任务。</p>
+        </div>
+        <div class="step">
+          <h3>控制镜头与节奏</h3>
+          <p>中景与特写交替，避免长时间静止画面。字幕保持一行不超过十二个字，保证小屏阅读舒适。</p>
+        </div>
+        <div class="step">
+          <h3>发布后复盘数据</h3>
+          <p>记录完播率与互动率，对照同系列内容找出差异，把有效做法沉淀为下一次的固定动作。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="authors" aria-labelledby="authorsTitle">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=60" alt="抖蜜达人主播在打光设备前录制生活类短视频内容" loading="lazy">
+      <div class="split-text">
+        <h2 id="authorsTitle">达人故事：稳定输出比偶尔爆款更重要</h2>
+        <p>在抖蜜社区里，被更多创作者引用的是这样一类账号：更新频率不算高，但每一条都有明确的问题意识。生活类达人「晚风记事」用半年时间把粉丝从零做到十二万，她的经验是先把选题表排满两周，再开始拍摄。</p>
+        <p>「我发现最耗时的不是拍摄，而是决定拍什么。抖蜜的选题日历帮我提前完成决策，拍摄当天只需要专注在画面和表达上。」她说。另一位美食类创作者则把脚本模板当作检查表使用，每次发布前逐项确认开场、信息点与结尾引导是否完整。</p>
+        <div class="author-actions">
+          <button class="btn btn-primary" type="button" id="copyLinkBtn">复制本页链接</button>
+          <button class="btn btn-ghost" type="button" id="favBtn" aria-pressed="false">☆ 收藏这篇文章</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">关于抖蜜的常见问题</h2>
+        <p>以下是创作者最常提出的疑问，点击任意问题进行展开或收起。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>抖蜜适合完全没有拍摄经验的新手吗？</summary>
+          <p>适合。抖蜜的选题与脚本都按可执行难度标注，新手可以先从单镜头、无转场的记录型内容开始，逐步增加字幕与节奏设计，不必一开始就追求复杂剪辑。</p>
+        </details>
+        <details>
+          <summary>使用抖蜜的选题会不会和很多人撞内容？</summary>
+          <p>选题框架是通用的，但你的素材、表达习惯和生活场景是独有的。抖蜜更鼓励在框架内替换细节，把同一主题拍出自己的视角，这比完全避开热门方向更有效。</p>
+        </details>
+        <details>
+          <summary>抖蜜的数据看板会收集哪些信息？</summary>
+          <p>数据看板仅展示你主动提交的内容表现记录，包括完播率、互动率与发布时间，用于个人复盘，不做对外公开，也不向第三方共享。</p>
+        </details>
+        <details>
+          <summary>多久更新一次比较合适？</summary>
+          <p>抖蜜建议先保证每周三条的稳定节奏，再根据复盘结果调整。持续的小步更新比短期密集发布更容易形成观众预期，也更利于长期积累。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="cta">
+      <h2>从下一条内容开始，加入抖蜜创作社区</h2>
+      <p>把你的更新计划写进抖蜜选题日历，用清晰的步骤完成每一次拍摄与复盘。内容创作不必孤军奋战，好的方法值得被更多人共享。</p>
+      <a class="btn btn-ghost" href="#topics">立即浏览选题库</a>
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>抖蜜</h3>
+        <p>抖蜜是面向短内容创作者的灵感与发布工作台，围绕选题、脚本、拍摄与复盘提供实用支持，帮助创作者建立稳定的更新节奏。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-list">
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#topics">热门选题</a></li>
+          <li><a href="#learn">创作指南</a></li>
+          <li><a href="#authors">达人故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul class="footer-list">
+          <li>内容建议：hello@doumi.example</li>
+          <li>创作者支持：support@doumi.example</li>
+          <li>更新时间：2026 年 12 月 24 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 抖蜜 · 短视频内容社区</span>
+      <span>抖蜜创作指南与选题灵感，持续更新中</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.querySelector('.nav-list');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 选题筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.topic-item');
+  var searchInput = document.getElementById('topicSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var cat = item.getAttribute('data-cat');
+      var title = item.getAttribute('data-title').toLowerCase();
+      var text = item.textContent.toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchKw = kw === '' || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible > 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var kw = searchInput.value.trim();
+    showToast(kw ? '已按「' + kw + '」筛选抖蜜选题' : '已显示全部抖蜜选题');
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '♡ ' + base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '♥ ' + (base + 1);
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+    if(pressed){
+      favBtn.setAttribute('aria-pressed','false');
+      favBtn.textContent = '☆ 收藏这篇文章';
+      showToast('已取消收藏');
+    }else{
+      favBtn.setAttribute('aria-pressed','true');
+      favBtn.textContent = '★ 已收藏';
+      showToast('已加入你的抖蜜收藏夹');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，去分享给创作伙伴吧');
+      }).catch(function(){
+        showToast('请手动复制浏览器地址栏链接');
+      });
+    }else{
+      showToast('已选中本页链接：' + url);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
